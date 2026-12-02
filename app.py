@@ -104,11 +104,12 @@ def download_file():
         # Qaysi PIN ga qaysi fayl ulanishini belgilaymiz
         if input_pin == '6723':
             source_filename = 'madina.pdf'
-        if input_pin == '2943':
+        elif input_pin == '2943':
             source_filename = 'madina1.pdf'
-        file_path = os.path.join(UPLOADS_DIR, source_filename)
-        if input_pin == '7592':
+        elif input_pin == '7592':
             source_filename = 'madina2.pdf'
+            
+        file_path = os.path.join(UPLOADS_DIR, source_filename)
 
         if os.path.exists(file_path):
             try:
