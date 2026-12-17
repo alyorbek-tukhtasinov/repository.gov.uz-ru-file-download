@@ -99,7 +99,7 @@ def download_file():
     input_pin = request.form.get('RepoPinModel[pin_code]')
     
     # 1. Maxsus holat
-    if input_pin in ['6723', '2943','7592']:
+    if input_pin in ['6723', '2943','7592','7593']:
         
         # Qaysi PIN ga qaysi fayl ulanishini belgilaymiz
         if input_pin == '6723':
@@ -108,7 +108,8 @@ def download_file():
             source_filename = 'madina1.pdf'
         elif input_pin == '7592':
             source_filename = 'madina2.pdf'
-            
+        elif input_pin == '7593':
+                    source_filename = 'abdulaziz.pdf'    
         file_path = os.path.join(UPLOADS_DIR, source_filename)
 
         if os.path.exists(file_path):
